@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+  <!-- 文字コード指定 -->
+  <meta charset="UTF-8">
+
+  <!-- サイトのタイトル -->
+  <title>ニッケン水族館</title>
+
+  <!-- スマホ用にviewportを設定 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Webフォント指定 -->
+  <!-- Montserrat（モントセラト） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+  <!-- Rajdhani（ラージダーニー） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500&display=swap" rel="stylesheet">
+  <!-- Roboto（ロボト） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <!-- Lato（ラト） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato&display=swap" rel="stylesheet">
+  <!-- こころ明朝 -->
+  <link href="https://fonts.googleapis.com/earlyaccess/kokoro.css" rel="stylesheet">
+
+  <!-- cssファイルへのリンク -->
+  <link rel="stylesheet" href="css/destyle.css"><!-- リセットcss -->
+  <link rel="stylesheet" href="css/bubble.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/zoom.css">
+
+  <!-- ファビコン -->
+  <link rel="icon" type="image/png" href="images/pic_favicon.png">
+
+</head>
+
+<body>
+
+  <!-- 全体を覆うコンテナ -->
+  <div class="wrapper" id="totop">
+
+    <!--ヘッダー-->
+    <header>
+
+      <!-- ヒーロー部分 -->
+      <!--
+        ヒーロー（ビッグイメージ）はサイトの中心、いわばサイトの顔です。
+        Webサイトの一番大きな写真を挿入する部分のことを言います。
+        この部分の言い方はたくさんあり、ビッグイメージやメインビジュアルと呼ばれる場合もあります。
+      -->
+      <section class="hero">
+
+        <div class="pc">
+          <!-- 動画 -->
+          <div class="video-box overlay">
+            <video class="video" muted autoplay loop playsinline>
+              <!-- muted: 音をmuteに（chromeやsafariではmuted属性で音をミュートにしないとautoplayが効かない）-->
+              <!-- autoplay: 自動再生する -->
+              <!-- loop: ループ再生する -->
+              <!-- playsinline: インライン再生（全画面にしない） -->
+              <source src="movie/aqua4.mp4" type="video/mp4">
+            </video>
+          </div>
+          <!-- 動画の上の見出し -->
+          <div class="text-box">
+            <h1>
+              <!--ニッケン水族館<br>-->Nikken Aquarium
+            </h1>
+          </div>
+        </div>
+
+        <div class="sp">
+          <p><img src="images/aqua4.jpg" alt=""></p>
+          <!-- 画像の上の見出し -->
+          <div class="text-box">
+            <h1>
+              <!--ニッケン水族館<br>-->Nikken Aquarium
+            </h1>
+          </div>
+        </div>
+
+      </section>
+
+    </header>
+    <!--/ヘッダー-->
+
+    <!-- メイン -->
+    <main id="container">
+
+      <!-- 泡エフェクト -->
+      <div class="bubbles">
+
+        <div class="container">
+
+          <h2>ニッケン水族館の紹介</h2>
+
+          <h3 class="orange margin_top_40px margin_bottom_15px">ニッケン水族館は設立50年以上の歴史がある、都内近郊でアクセスし易い場所にある海洋水族館です!</h3>
+
+          <div class="description">
+
+            <p>
+              ニッケン水族館で会えるイルカ、アザラシ、クラゲなど沢山の仲間達を紹介します。<br>他にもイベント、施設案内の最新情報を随時アップ中！
+            </p>
+
+            <p class="caution">
+              ※現在新型コロナウィルスの感染防止のため、2022年6月1日より当面の間、以下の営業時間とさせていただきます。<br>
+              営業時間 10:00～17:00<br>
+            </p>
+
+          </div>
+
+        </div>
+
+        <div class="container">
+          <h3 class="orange margin_top_40px">世界中の魚・海洋生物たち130種類5000匹が大集合! </h3>
+        </div>
+
+        <div class="container_flex">
+
+          <div class="num">
+            <h4 id="box1"><span class="count-up">100</span></h4>
+            <p>100種類以上の魚</p>
+          </div>
+
+          <div class="num">
+            <h4 id="box2"><span class="count-up">30</span></h4>
+            <p>30種類以上の海洋生物</p>
+          </div>
+
+          <div class="num">
+            <h4 id="box3"><span class="count-up">5000</span></h4>
+            <p>総数5000匹以上</p>
+          </div>
+
+        </div>
+
+        <div class="container">
+          <h3 class="orange margin_top_40px">こんな魚・海洋生物が皆さんに会えるのを待ってます！</h3>
+        </div>
+
+        <div class="container_flex">
+
+          <div class="fish">
+            <h3>ナンヨウハギ</h3>
+            <!-- <p><img src="images/pic_view_2.jpg" alt="" width="300" height="200"></p> -->
+            <p class="zoomIn"><a href="#"><span class="mask"><img src="images/pic_view_2.jpg" alt=""></span></a></p>
+            <p class="detail">ナンヨウハギは、魚の種類としてはニザダイ科に分類される海水魚です。濃い青の体色をベースに、独特な黒い模様と黄色い尾鰭が特徴的です。</p>
+          </div>
+
+          <div class="fish">
+            <h3>クラゲ</h3>
+            <!-- <p><img src="images/pic_view_1.jpg" alt="" width="300" height="200"></p> -->
+            <p class="zoomIn"><a href="#"><span class="mask"><img src="images/pic_view_1.jpg" alt=""></span></a></p>
+            <p class="detail">クラゲは、刺胞（しほう）動物と呼ばれる生き物のうち、淡水または海水で水の流れに身を任せてふわふわと浮遊して暮らす生き物の総称。<br>
+              イソギンチャクやサンゴの仲間でもあります。</p>
+          </div>
+
+        </div>
+
+        <div class="container">
+          <h3 class="orange margin_top_40px">他にもこんな仲間達が！</h3>
+        </div>
+
+        <div class="container_flex">
+          <div class="item_other">
+            <p><img src="images/icon_seahorse_orange.png" alt="" width="128" height="128"></p>
+            <p><span class="shironuki">タツノオトシゴ</span></p>
+            <p class="detail">その姿から海の竜とも呼ばれ、見た目は変わってますが魚の一種です</p>
+          </div>
+          <div class="item_other">
+            <p><img src="images/icon_kumanomi_orange.png" alt="" width="128" height="128"></p>
+            <p><span class="shironuki">クマノミ</span></p>
+            <p class="detail">人気NO1！映画の主人公にもなった色鮮やかな熱帯魚です</p>
+          </div>
+          <div class="item_other">
+            <p><img src="images/icon_hitode_orange.png" alt="" width="128" height="128"></p>
+            <p><span class="shironuki">ヒトデ</span></p>
+            <p class="detail">魚以外にも様々な海生動物の生態をご覧頂けます！</p>
+          </div>
+          <div class="item_other">
+            <p><img src="images/icon_manbow_orange.png" alt="" width="128" height="128"></p>
+            <p><span class="shironuki">マンボウ</span></p>
+            <p class="detail">ヒレの動きに注目！水族館の癒やし系、性格はおっとり系です</p>
+          </div>
+          <div class="item_other">
+            <p><img src="images/icon_shrimp_orange.png" alt="" width="128" height="128"></p>
+            <p><span class="shironuki">エビ</span></p>
+            <p class="detail">エビやカニなどの甲殻類も！</p>
+          </div>
+          <div class="item_other">
+            <p><img src="images/icon_iruka_orange.png" alt="" width="128" height="128"></p>
+            <p><span class="shironuki">イルカ</span></p>
+            <p class="detail">空を飛び、水を駆けるイルカショーも！華麗な演技をご覧ください</p>
+          </div>
+        </div>
+
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+
+      </div>
+
+    </main>
+
+    <footer>
+
+      <div class="map_area">
+        <h3 class="bold access">アクセス</h3>
+        <div class="googlemap-bw">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3232.9386375858708!2d139.7909961152642!3d35.87502058014958!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018968cadbe9f7b%3A0x4f318805aaacf26!2z44CSMzQzLTA4NDUg5Z-8546J55yM6LaK6LC35biC5Y2X6LaK6LC377yR5LiB55uu77yR77yV4oiS77yR!5e0!3m2!1sja!2sjp!4v1662199307126!5m2!1sja!2sjp"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </section>
+        </div>
+      </div>
+
+      <div class="container_flex">
+        <div>
+          <h3 class="bold">施設案内</h3>
+          <p><a href="#">営業時間</a></p>
+          <p><a href="#">イベントスケジュール</a></p>
+          <p><a href="#">料金</a></p>
+          <p><a href="#">団体の申し込み</a></p>
+          <p><a href="#">レストラン</a></p>
+        </div>
+        <div>
+          <h3 class="bold">サイトポリシー</h3>
+          <p><a href="#">個人情報の取扱いについて</a></p>
+          <p><a href="#">サイトマップ</a></p>
+          <p><a href="#">動物取扱業に関する表示</a></p>
+        </div>
+        <div>
+          <h3 class="bold">運営会社</h3>
+          <p><a href="#">会社概要</a></p>
+          <p><a href="#">会社沿革</a></p>
+          <p><a href="#">グループ会社</a></p>
+          <p><a href="#">採用情報</a></p>
+        </div>
+      </div>
+
+      <p class="totop"><a href="#totop">ページトップへ戻る</a>&nbsp;</p>
+
+      <div class="sns">
+        <p><a href="#"><img src="images/pic_icon_twitter.png" alt="twitter" width="32" height="32"></a></p>
+        <p><a href="#"><img src="images/pic_icon_insta.png" alt="twitter" width="32" height="32"></a></p>
+        <p><a href="#"><img src="images/pic_icon_facebook.png" alt="twitter" width="32" height="32"></a></p>
+      </div>
+
+      <div class="access_copyright">
+        <p>
+          <access>住所: 〒343-0845 埼玉県越谷市南越谷1-15-1 南越谷ラクーン5F　電話: 0xxx-xx-xxx</access>
+        </p>
+        <p><small>Copyright &copy; 2022 ニッケン水族館 All Rights Reserved.</small></p>
+      </div>
+
+    </footer>
+
+    <!-- jQuery本体の読み込み -->
+    <script src="js/jquery-3.6.0.min.js"></script>
+
+    <!-- スムーズスクロールのjsを読み込み -->
+    <script src="js/scroll.js"></script>
+
+    <!-- 数字カウントダウン/アップのライブラリjsを読み込み -->
+    <script src="js/jquery.inview.js"></script>
+
+    <!-- 数字カウントダウン/アップのjs -->
+    <script src="js/countup.js"></script>
+
+</body>
+
+</html>

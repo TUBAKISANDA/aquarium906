@@ -1,0 +1,439 @@
+@charset "utf-8";
+
+/* common *********************/
+body {
+    /* background-color: #f9fbf9; */
+    background: #1a1e23;
+    color: #484848;
+    font-size: 1rem;
+    font-family: "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, "ＭＳ Ｐゴシック", sans-serif;
+    /* boxの横幅指定にborder幅を含める */
+    box-sizing: border-box;
+}
+
+/* 全体を800px内に収める */
+.wrapper {
+    /* width: 800px;
+    height: 400px; */
+    margin: 0 auto;
+    /* border: solid 1px red; */
+    /* height: 100vh; */
+    /* overflow: scroll; */
+}
+
+p {
+    line-height: 1.7;
+}
+
+/* wrap */
+.hero {
+    position: relative;
+}
+
+/* video */
+
+.video-box {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: 100vh;
+    /* border: solid 1px yellow; */
+}
+
+.video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    -webkit-transform: translate(-50%, -50%);
+    -moz-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
+
+/* overlay */
+.overlay::after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    content: "";
+    background: rgba(0, 0, 0, 0.4);
+}
+
+/* text */
+.text-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    -webkit-transform: translate(-50%, -50%);
+    -moz-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
+
+h1 {
+    /* font-family: Roboto; */
+    font-family: 'Roboto', sans-serif;
+    font-size: 72px;
+    font-weight: bold;
+    line-height: 1.2;
+    padding: 0 50px;
+    text-align: center;
+    color: #fff;
+    /* font-family: "Kokoro"; */
+    letter-spacing: 0.1em;
+}
+
+h2 {
+    color: #f9fbf9;
+    font-size: 48px;
+    /* font-family: Montserrat; */
+    letter-spacing: 0.1rem;
+    margin: 20px 0;
+    margin-top: 40px;
+    /* font-weight: bold; */
+}
+
+h3 {
+    color: #f9fbf9;
+    font-size: 24px;
+    font-family: Roboto;
+    font-family: 'Lato', sans-serif;
+    letter-spacing: 0.05rem;
+}
+
+h4 {
+    color: #f9fbf9;
+    font-size: 60px;
+    font-family: Roboto;
+    font-family: 'Lato', sans-serif;
+    letter-spacing: 0.2rem;
+    color: rgb(27, 153, 211);
+    font-weight: bold;
+}
+
+p {
+    color: #b7bbb7;
+    /* Snow White */
+    color: #f0f0f0;
+    /* font-family: "Kokoro"; */
+    font-family: 'Lato', sans-serif;
+}
+
+main {
+    /* width: 1000px;
+    margin: 0 auto; */
+}
+
+.container {
+    width: 1000px;
+    margin: 0 auto;
+}
+
+.container_flex {
+    display: flex;
+    justify-content: space-around;
+
+    flex-wrap: wrap;
+
+    /* border: solid 1px pink; */
+    width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.content_wrapper {
+    width: 90%;
+    /* border: solid 1px skyblue; */
+    margin: 0 auto;
+    /* height: 2000px; */
+    /* overflow-y: scroll; */
+}
+
+.blue {
+    color: rgb(27, 153, 211);
+}
+
+.fish {
+    width: 40%;
+    border: solid 1px greenyellow;
+    border-radius: 5px;
+    background-color: rgba(172, 255, 47, 0.1);
+    padding: 10px;
+    text-align: center;
+}
+
+/* .fish img {
+    border-radius: 10px;
+} */
+
+.fish p {
+    margin: 5px;
+}
+
+.fish h3 {
+    margin: 10px auto;
+    font-weight: bold;
+}
+
+
+.fish img {
+    width: 100%;
+    height: auto;
+}
+
+.zoomIn {
+    margin: 0 auto;
+    /*中央揃え*/
+}
+
+.shironuki {
+    background-color: rgb(25, 111, 240);
+    color: white;
+    font-weight: bold;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.shironuki_orange {
+    background-color: rgb(241, 170, 14);
+    color: white;
+    font-weight: bold;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.orange {
+    color: orange;
+}
+
+.item_other {
+    width: 33%;
+    /* border: solid 1px skyblue; */
+    text-align: center;
+}
+
+.item_other p {
+    margin: 10px;
+}
+
+.item_other:last-child {
+    padding-bottom: 60px;
+    /* background-color: red; */
+}
+
+.detail {
+    text-align: left;
+}
+
+.margin_top_40px {
+    margin-top: 80px;
+}
+
+.margin_bottom_15px {
+    margin-bottom: 15px;
+}
+
+.caution {
+    color: #cccccc;
+}
+
+.map_area {
+    width: 100%;
+    background-color: #333333;
+    padding-bottom: 20px;
+}
+
+.googlemap-bw iframe {
+    -webkit-filter: grayscale(100%);
+    -moz-filter: grayscale(100%);
+    -ms-filter: grayscale(100%);
+    -o-filter: grayscale(100%);
+    filter: grayscale(100%);
+
+    margin: 0 auto;
+    padding: 20px;
+    display: block;
+
+}
+
+/* フッター */
+footer {
+    background-color: #484848;
+    /* width: 1000px; */
+    margin: 0 auto;
+    /* border: solid 1px gray; */
+    /* margin-top: 50px; */
+}
+
+footer h3 {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.access {
+    margin: 0 auto;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.access_copyright {
+    background-color: #1a1e23;
+    /* margin-top: 20px; */
+    /* border: solid 1px darkgray; */
+    text-align: center;
+    padding: 20px;
+}
+
+.access_copyright p {
+    font-size: 90%;
+}
+
+footer a {
+    text-decoration: underline;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.totop {
+    width: 1000px;
+    text-align: right;
+    margin: 0 auto;
+    font-size: 80%;
+    /* border: solid 1px darkgray; */
+    padding-bottom: 20px;
+}
+
+.sns {
+    width: 300px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.bubble {
+    display: block;
+}
+
+.pc {
+    display: block;
+}
+
+.sp {
+    display: none;
+}
+
+
+/* 1000px以下の場合 */
+@media (max-width:1000px) {
+
+    /* common *********************/
+    p {
+        /* color: #1a1e23;
+        background-color: #cccccc; */
+    }
+
+    .bubble {
+        display: none;
+    }
+
+    .pc {
+        display: none;
+    }
+
+    .sp {
+        display: block;
+    }
+
+    .sp img {
+        width: 100%;
+        height: auto;
+    }
+
+    .wrapper {
+        /* width: auto; */
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 40px;
+        /* text-shadow: 5px 5px 5px 0px #1a1e23; */
+    }
+
+    h2 {
+        font-size: 30px;
+        width: 100%;
+        word-wrap: break-word;
+        overflow-wrap: normal;
+        margin-left: 10px;
+    }
+
+    h3 {
+        font-size: 24px;
+        width: 90%;
+        word-wrap: break-word;
+        overflow-wrap: normal;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .container {
+        width: 100%;
+    }
+
+    .container_flex {
+        width: 100%;
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+
+    .description {
+        padding: 0 10px;
+        ;
+        margin: 0 auto;
+    }
+
+    .fish {
+        width: 90%;
+        text-align: center;
+        margin: 0 auto;
+        margin-bottom: 20px;
+    }
+
+    .fish img {
+        border-radius: 10px;
+        width: 90%;
+        height: auto;
+    }
+
+    .item_other {
+        width: 90%;
+        margin: 0 auto;
+        margin-bottom: 20px;
+    }
+
+    .googlemap-bw iframe {
+        width: 90%;
+    }
+
+    .totop {
+        width: 100%;
+    }
+
+    footer h3 {
+        margin-bottom: 0;
+        margin-top: 30px;
+        margin-left: -5px;
+        /* border: solid 1px red; */
+    }
+
+}
